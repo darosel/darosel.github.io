@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E141B">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CarSeek</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+<!-- CarSeek: delad plats. Läser parametrarna i adressen (lat, lon, n, t, pl, s) i webbläsaren. Inga spårare,
+     ingen extern JS, inget skickas någonstans. Har mottagaren CarSeek öppnas länken direkt i appen i stället. -->
+<main>
+  <header class="brand">
+    <img src="icon.png" width="56" height="56" alt="">
+    <span class="word">Car<span class="seek">Seek</span></span>
+  </header>
+
+  <section id="place" hidden>
+    <p class="kicker" data-t="kicker"></p>
+    <h1 id="name"></h1>
+    <p id="where" class="where"></p>
+    <a id="maps" class="button primary" rel="noopener noreferrer" data-t="maps"></a>
+    <a id="get" class="button secondary disabled" aria-disabled="true"><span data-t="get"></span> <span class="soon" data-t="soon"></span></a>
+    <p class="note" data-t="note"></p>
+  </section>
+
+  <section id="error" hidden>
+    <h1 data-t="errorTitle"></h1>
+    <p class="where" data-t="errorText"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

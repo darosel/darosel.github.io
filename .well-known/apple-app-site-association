@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RV44BK95P7.com.sereman.carseek"],
+        "components": [
+          {
+            "/": "/carseek/p*",
+            "comment": "CarSeek: Dela plats"
+          }
+        ]
+      }
+    ]
+  }
+}

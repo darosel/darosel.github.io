@@ -1,0 +1,9 @@
+# darosel.github.io
+
+GitHub Pages för Darosel.Apps (domänens rot).
+
+- `.well-known/apple-app-site-association`: universella länkar för CarSeek (`RV44BK95P7.com.sereman.carseek`,
+  sökvägen `/carseek/p*`). Utan filändelse; `.nojekyll` gör att GitHub Pages publicerar `.well-known`.
+- `carseek/p/`: sidan för "Dela plats" när mottagaren inte har CarSeek. Läser `lat`, `lon`, `n` (namn), `t` (typ),
+  `pl` (plan) och `s` (sektion) i webbläsaren. `noindex`, inga spårare, ingen extern JS.
+  TODO: App Store-länken i `carseek/p/app.js` (`APP_STORE_URL`) när appen är publicerad.
