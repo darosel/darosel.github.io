@@ -1,0 +1,45 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0E141B;color:#E8EEF3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+.top{max-width:760px;margin:0 auto;padding:14px 20px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.top .home{display:block;line-height:0;border-radius:8px}
+.top .home img{width:132px;height:auto}
+.langs{display:flex;gap:2px;margin-left:auto;font-size:13px}
+.langs button{background:none;border:0;color:#9AA8B5;font:inherit;font-weight:600;letter-spacing:.04em;padding:8px 7px;border-radius:8px;cursor:pointer;min-width:36px;min-height:36px}
+.langs button[aria-pressed="true"]{color:#4ADE80}
+.langs button:hover,.langs button:focus-visible{color:#E8EEF3;outline:none;background:#141C25}
+.hero{max-width:760px;margin:0 auto;padding:40px 24px 40px;text-align:center}
+.logo{display:flex;justify-content:center;margin:0 auto 18px}
+.logo svg{width:100%;height:auto;max-width:440px;overflow:visible}
+h1{font-size:clamp(26px,5vw,40px);margin:8px 0 10px;letter-spacing:-.5px}
+.lead{color:#9AA8B5;font-size:17px;line-height:1.5;margin:0 auto 26px;max-width:520px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:14px;border:1px solid #2A3846;background:#141C25;font-weight:700;font-size:15px;text-align:left}
+.badge small{display:block;font-weight:500;color:#9AA8B5;font-size:12px}
+.grid{max-width:760px;margin:0 auto;padding:8px 24px 48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{display:flex;gap:14px;align-items:center;padding:16px;border-radius:18px;background:#1A2430;border:1px solid #24323F;text-align:left}
+.ic{width:46px;height:46px;border-radius:14px;background:rgba(74,222,128,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.t{font-weight:700;font-size:16px} .s{color:#9AA8B5;font-size:14px;margin-top:2px}
+.seek{animation:coaster 5s linear .5s infinite both}
+@keyframes coaster{0.0%{transform:translate(-200px,-0px)}3.5%{transform:translate(-189px,-27px)}7.1%{transform:translate(-159px,-43px)}10.6%{transform:translate(-111px,-42px)}14.2%{transform:translate(-52px,-23px)}17.7%{transform:translate(13px,6px)}21.2%{transform:translate(77px,32px)}24.8%{transform:translate(132px,45px)}28.3%{transform:translate(173px,39px)}31.9%{transform:translate(196px,17px)}35.4%{transform:translate(198px,-12px)}39.0%{transform:translate(179px,-36px)}42.5%{transform:translate(141px,-45px)}46.0%{transform:translate(88px,-36px)}49.6%{transform:translate(26px,-12px)}53.1%{transform:translate(-39px,17px)}56.7%{transform:translate(-100px,39px)}60.2%{transform:translate(-150px,45px)}63.8%{transform:translate(-185px,32px)}67.3%{transform:translate(-200px,6px)}70.8%{transform:translate(-193px,-23px)}74.4%{transform:translate(-166px,-42px)}77.9%{transform:translate(-122px,-43px)}81.5%{transform:translate(-64px,-27px)}85.0%{transform:translate(-0px,-0px)}88%{transform:translate(5px,-3px)}91%,100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion: reduce){.seek{animation:none}}
+a{color:#4ADE80}a:hover{color:#86EFAC}
+.doc{max-width:720px;margin:0 auto;padding:28px 24px 40px;line-height:1.6}
+.doc h1{font-size:clamp(26px,5vw,34px);margin:8px 0 6px}
+.doc .updated{color:#9AA8B5;font-size:14px;margin:0 0 22px}
+.doc .intro{font-size:17px;color:#C9D3DC}
+.doc h2{font-size:18px;margin:26px 0 6px}
+.doc p,.doc li{color:#C9D3DC;font-size:16px}
+.doc ul{padding-left:1.2em}
+.doc details{background:#1A2430;border:1px solid #24323F;border-radius:16px;margin:10px 0;padding:0 18px}
+.doc summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.doc summary::-webkit-details-marker{display:none}
+.doc summary::after{content:"+";color:#4ADE80;font-weight:700}
+.doc details[open] summary::after{content:"\2212"}
+.doc details>div{padding:0 0 14px}
+.doc details p,.doc details li{margin:0 0 8px}
+.contact{margin-top:28px;padding:20px;border-radius:18px;background:#141C25;border:1px solid #2A3846}
+.contact h2{margin-top:0}
+.contact a.mail{display:inline-block;margin-top:6px;font-weight:700;font-size:17px}
+footer{max-width:760px;margin:0 auto;padding:18px 24px 40px;border-top:1px solid #1E2A36;color:#9AA8B5;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center}
+footer a{color:#9AA8B5}footer a:hover{color:#E8EEF3}
