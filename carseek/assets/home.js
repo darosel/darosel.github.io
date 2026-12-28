@@ -55,10 +55,4 @@ var APP_STORE_URL = '';
       loadVideo();
     }, { threshold: 0.1 }).observe(video);
   } else { videoSeen = true; loadVideo(); }
-
-  var arrows = document.querySelectorAll('.arrows button');
-  for (var k = 0; k < arrows.length; k++) arrows[k].addEventListener('click', function () {
-    var step = shots.children[1].offsetLeft - shots.children[0].offsetLeft;
-    shots.scrollBy({ left: step * 2 * Number(this.getAttribute('data-dir')), behavior: calm ? 'auto' : 'smooth' });
-  });
 })();
