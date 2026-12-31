@@ -44,3 +44,4 @@ a{color:#4ADE80}a:hover{color:#86EFAC}
 footer{max-width:760px;margin:0 auto;padding:18px 24px 40px;border-top:1px solid #1E2A36;color:#9AA8B5;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center}
 footer a{color:#9AA8B5}footer a:hover{color:#E8EEF3}
 @media (max-width:359px){.langs button{padding:8px 4px;min-width:28px}}
+.doc .updated.note{margin-bottom:4px}
