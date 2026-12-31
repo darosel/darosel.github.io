@@ -15,7 +15,9 @@
   }
   var q = null, saved = null;
   try { q = norm(new URLSearchParams(location.search).get('lang')); } catch (e) {}
-  try { saved = norm(localStorage.getItem('carseek-lang')); } catch (e) {}
+  // 'lang' delas med de andra sidorna på darosel.github.io; 'carseek-lang' är den äldre nyckeln.
+  try { saved = norm(localStorage.getItem('lang') || localStorage.getItem('carseek-lang')); } catch (e) {}
+  if (q) { try { localStorage.setItem('lang', q); } catch (e) {} }
   function apply(l) {
     document.documentElement.lang = l === 'nb' ? 'nb' : l;
     var els = document.querySelectorAll('[data-l]');
@@ -29,7 +31,7 @@
   var buttons = document.querySelectorAll('.langs button');
   for (var k = 0; k < buttons.length; k++) buttons[k].addEventListener('click', function () {
     var l = this.getAttribute('data-lang'); apply(l);
-    try { localStorage.setItem('carseek-lang', l); } catch (e) {}
+    try { localStorage.setItem('lang', l); } catch (e) {}
     if (q) { try { var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {} }
   });
 })();

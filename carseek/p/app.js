@@ -2,8 +2,8 @@
 (function () {
   'use strict';
 
-  // TODO: App Store-länken när CarSeek är publicerad. Tills dess visas "Kommer snart".
-  var APP_STORE_URL = null;
+  // App Store-länken: byts bara här. null visar "Kommer snart".
+  var APP_STORE_URL = 'https://apps.apple.com/se/app/carseek-hitta-bilen-p-skiva/id6844194340';
 
   var TEXTS = {
     sv: {

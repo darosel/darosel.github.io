@@ -6,9 +6,11 @@ GitHub Pages för Darosel.Apps (domänens rot).
   sökvägen `/carseek/p*`). Utan filändelse; `.nojekyll` gör att GitHub Pages publicerar `.well-known`.
 - `carseek/p/`: sidan för "Dela plats" när mottagaren inte har CarSeek. Läser `lat`, `lon`, `n` (namn), `t` (typ),
   `pl` (plan) och `s` (sektion) i webbläsaren. `noindex`, inga spårare, ingen extern JS.
-  TODO: App Store-länken i `carseek/p/app.js` (`APP_STORE_URL`) när appen är publicerad.
+  App Store-länken: `APP_STORE_URL` i `carseek/p/app.js`.
 - `carseek/` (startsida), `carseek/privacy/` (integritetspolicy) och `carseek/support/` (FAQ): fem språk (sv, fi, nb,
   da, en) efter `navigator.language`, `?lang=` eller språkväljaren. Gemensamt i `carseek/assets/` (`site.css`,
   `site.js`, `logo.svg`). Ingen extern JS. Obs: universella länken `/carseek/p*` matchar även `/carseek/privacy/`.
-- Startsidan har egen stil och logik: `carseek/assets/home.css` och `home.js`. TODO vid släpp: fyll i `APP_STORE_URL`
-  överst i `home.js`, då byts "Kommer snart" mot Apples märke. Video och bilder: `carseek/media/<namn>-<språk>`.
+- Startsidan har egen stil och logik: `carseek/assets/home.css` och `home.js`. App Store-länken: `APP_STORE_URL`
+  överst i `home.js`. Apples märken per språk: `carseek/assets/badges/`. Video och bilder: `carseek/media/<namn>-<språk>`.
+- Språkvalet sparas i localStorage `lang`, som delas med darosel-apps, weekspark-legal, dictamen-legal och keyharbor
+  (samma domän).

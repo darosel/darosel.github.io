@@ -1,5 +1,5 @@
-// Startsidan. Fyll i App Store-länken när appen är publicerad: då byts "Kommer snart" mot Apples märke.
-var APP_STORE_URL = '';
+// Startsidan. App Store-länken: byts bara här. Tom sträng visar "Kommer snart" i stället för Apples märke.
+var APP_STORE_URL = 'https://apps.apple.com/se/app/carseek-hitta-bilen-p-skiva/id6844194340';
 
 (function () {
   var root = document.documentElement;
@@ -7,6 +7,8 @@ var APP_STORE_URL = '';
   var shots = document.getElementById('shots');
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var videoSeen = false, current = null;
+  var badge = document.querySelector('#store img');
+  var BADGE_ALT = { sv: 'Hämta i App Store', fi: 'Lataa App Storesta', nb: 'Last ned fra App Store', da: 'Hent i App Store', en: 'Download on the App Store' };
 
   if (APP_STORE_URL) {
     var store = document.getElementById('store');
@@ -34,6 +36,8 @@ var APP_STORE_URL = '';
     if (l === current) return;
     current = l;
     video.poster = 'media/poster-' + l + '.jpg';
+    badge.src = 'assets/badges/app-store-' + l + '.svg';
+    badge.alt = BADGE_ALT[l];
     if (videoSeen) loadVideo();
     var imgs = shots.querySelectorAll('img');
     for (var i = 0; i < imgs.length; i++) {
